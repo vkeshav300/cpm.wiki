@@ -45,12 +45,12 @@ Any pre-existing header/source files with the same names will be overwritten
 cpm class [names]
 ```
 #### Arguments
-- `names`: the names for the files (auto capitalization will be performed for class names
+- `names`: the names for the files (auto capitalization will be performed for class names)
 #### Flags
 - `-p=[parent file name]`: specify parent class file to inherit from
 - - `--private`: inherit private aspects of parent class
 - - `--protected`: inherit protected aspects of parent class
-- - Note: this will automatically change all `private` aspects in the parent class to `protected` unless protected already exists within the parent class.
+- - Note: this will automatically change all `private` aspects in the parent class to `protected` unless protected already exists within the parent class
 - `--singleton`: create a singleton class
 - `--hpp`: use `.hpp` for header files instead of `.h`
 ## config
