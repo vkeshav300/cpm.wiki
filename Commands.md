@@ -51,7 +51,10 @@ cpm class [names]
 - - `--private`: inherit private aspects of parent class
 - - `--protected`: inherit protected aspects of parent class
 - - Note: this will automatically change all `private` aspects in the parent class to `protected` unless protected already exists within the parent class
-- `--singleton`: create a singleton class
+- `--singleton`: create singletons
+- `--interface`: create interface
+- - First argument is treated as class to be created
+- - Following arguments are treated as functions to add to interface
 - `--hpp`: use `.hpp` for header files instead of `.h`
 ## config
 Edit configuration variables to customize experience
