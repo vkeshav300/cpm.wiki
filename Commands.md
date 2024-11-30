@@ -1,4 +1,3 @@
-# CPM Commands
 Contains documentation on all of the commands in CPM
 ## version
 Logs the current version of cpm
