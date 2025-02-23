@@ -55,6 +55,18 @@ cpm class [names]
 - - First argument is treated as class to be created
 - - Following arguments are treated as functions to add to interface
 - `--hpp`: use `.hpp` for header files instead of `.h`
+## struct
+Create a header-source file pair with a struct
+Any pre-existing header/source files with the same names will be overwritten
+#### Usage
+```
+cpm struct [names]
+```
+#### Arguments
+- `names`: the names for the files (auto capitalization will be performed for struct names)
+#### Flags
+- `-p=[parent file name]`: specify parent struct file to inherit from
+- `--hpp`: use `.hpp` for header files instead of `.h`
 ## config
 Edit configuration variables to customize experience
 #### Usage
