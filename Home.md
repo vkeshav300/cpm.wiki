@@ -4,8 +4,8 @@ Welcome to the CMP wiki!
 
 
 ## Pages
-[Introduction](https://github.com/vkeshab300/cpm/wiki/Introduction)
+[Introduction](https://github.com/vkeshav300/cpm/wiki/Introduction)
 
-[Installation](https://github.com/vkeshab300/cpm/wiki/Installation)
+[Installation](https://github.com/vkeshav300/cpm/wiki/Installation)
 
-[Commands](https://github.com/vkeshab300/cpm/wiki/Commands)
+[Commands](https://github.com/vkeshav300/cpm/wiki/Commands)
