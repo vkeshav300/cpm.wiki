@@ -5,11 +5,11 @@ Logs the current version of cpm
 ```
 cpm version
 ```
-## create
-Create a new C/C++ project
+## init
+Initializes a new C/C++ project
 #### Usage
 ```
-cpm create [language]
+cpm init [language]
 ```
 #### Arguments
 - `language`: what language the project is based in
